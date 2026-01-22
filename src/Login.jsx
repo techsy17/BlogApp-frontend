@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { fetchData } from "./api"; // api helper
 
 const Login = () => {
@@ -43,7 +44,7 @@ const Login = () => {
         <label>Password:</label>
         <input type="password" required value={password} onChange={(e) => setPassword(e.target.value)} />
 
-        <a href="/register">Create a New Account? SignUp</a>
+       <Link to="/register">Create a New Account? SignUp</Link>
         <button type="submit">Login</button>
       </form>
     </div>
