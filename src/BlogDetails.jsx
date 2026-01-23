@@ -1,7 +1,7 @@
 import { useParams } from "react-router-dom";
 import useFetchAuthorized from "./useFetchAuthorized";
 import { useNavigate } from "react-router-dom";
-import { fetchData } from "./api"; // helper import
+import { fetchData } from "./api";
 
 const BlogDetails = () => {
   const { id } = useParams();
@@ -53,7 +53,6 @@ const BlogDetails = () => {
         <article>
           <h2>{blog.title}</h2>
           <p>Written By {blog.author}</p>
-          <div>{blog.body}</div>
           {blog.body ? (
             <div>{blog.body}</div>
           ) : (

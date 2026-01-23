@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { fetchData } from "./api"; // helper
+import { fetchData } from "./api";
 
 const Register = () => {
   const [username, setUserName] = useState('');
