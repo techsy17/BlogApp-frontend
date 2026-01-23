@@ -36,6 +36,10 @@ const UpdateMyBlog = () => {
             })
     }
 
+    useEffect(() => {
+        getMyBlog()
+    }, [id])
+
     const getMyBlog = async () => {
         try {
             const data = await fetchData('/api/myblogs/' + id, {
@@ -52,27 +56,25 @@ const UpdateMyBlog = () => {
             setError(error.messgae);
             console.error(error);
         }
-
-        useEffect(() => {
-            getMyBlog()
-        }, [id])
-
-        return (
-            <div className="updatemyblog">
-                <h2>Update My Blog</h2>
-
-                <label>Blog Title: </label>
-                <input type="text" required value={title} onChange={(e) => setTitle(e.target.value)} />
-
-                <label>Blog Body: </label>
-                <input type="text" required value={body} onChange={(e) => setBody(e.target.value)} />
-
-                <label>Blog Author: </label>
-                <input type="text" required value={author} onChange={(e) => setAuthor(e.target.value)} />
-
-                <button onClick={handleUpdateMyBlog}>Update Blog</button>
-            </div>
-        )
     }
+
+
+    return (
+        <div className="updatemyblog">
+            <h2>Update My Blog</h2>
+
+            <label>Blog Title: </label>
+            <input type="text" required value={title} onChange={(e) => setTitle(e.target.value)} />
+
+            <label>Blog Body: </label>
+            <input type="text" required value={body} onChange={(e) => setBody(e.target.value)} />
+
+            <label>Blog Author: </label>
+            <input type="text" required value={author} onChange={(e) => setAuthor(e.target.value)} />
+
+            <button onClick={handleUpdateMyBlog}>Update Blog</button>
+        </div>
+    )
 }
-    export default UpdateMyBlog;
+
+export default UpdateMyBlog;
