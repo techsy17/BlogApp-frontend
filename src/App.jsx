@@ -11,7 +11,7 @@ import Register from './Register'
 import MyBlogList from './MyBlogList'
 import MyBlog from './MyBlog'
 import MyBlogDetails from './MyBlogDetails'
-import UpdateMyBlog from '../UpdateMyBlog'
+import UpdateMyBlog from './UpdateMyBlog'
 import NotFound from './NotFound'
 
 function App() {
