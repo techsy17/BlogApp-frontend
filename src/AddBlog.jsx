@@ -68,6 +68,7 @@
 
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { fetchData } from "./api";
 
 const AddBlog = () => {
 
@@ -89,7 +90,7 @@ const AddBlog = () => {
         setIsPending(true);
 
         // fetch('http://localhost:8000/api/add')  --> Add Blog Without Subscription
-        fetch('http://localhost:8000/api/addblog-subscripted', {   // Adding Blog With Blog Subscription Type 
+        fetchData('/api/addblog-subscripted', {   // Adding Blog With Blog Subscription Type 
             method: 'POST',
             headers: {
                 "Content-Type": "application/json",
