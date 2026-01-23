@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
+import { fetchData } from "./api";
 
 const UpdateMyBlog = () => {
 
@@ -16,7 +17,7 @@ const UpdateMyBlog = () => {
     const handleUpdateMyBlog = (e) => {
         e.preventDefault();
         const myBlog = {title,body,author};
-        fetch('http://localhost:8000/api/myblogs/' +id,{
+        fetchData('/api/myblogs/' +id,{
             method: 'PUT',
             headers: {
                 "Content-Type":"application/json",
@@ -36,7 +37,7 @@ const UpdateMyBlog = () => {
     }
 
     const getMyBlog = ()=>{
-        fetch('http://localhost:8000/api/myblogs/' +id,{
+        fetchData('/api/myblogs/' +id,{
             method: 'GET',
             headers: {
                 "Content-Type":"application/json",
