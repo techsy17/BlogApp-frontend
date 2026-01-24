@@ -1,4 +1,5 @@
-import './App.css'
+// import './App.css'
+import './index.css'
 import Navbar from './Navbar'
 import Home from './Home'
 import BlogDetails from './BlogDetails'
