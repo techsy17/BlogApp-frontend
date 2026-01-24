@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { fetchData } from "./api";
+import { toast } from "react-toastify";
 
 const Register = () => {
   const [username, setUserName] = useState('');
@@ -21,10 +22,12 @@ const Register = () => {
 
       if (!finalData.success) {
         console.log("Server request failed. Please try again...");
-        return navigate(0); // reload page
+        toast.error(finalData.message);
+        return
       }
 
       console.log("Registration Successful");
+      toast.success(finalData.message);
       navigate('/login');
 
     } catch (error) {

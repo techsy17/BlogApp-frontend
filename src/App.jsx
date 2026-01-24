@@ -13,6 +13,7 @@ import MyBlog from './MyBlog'
 import MyBlogDetails from './MyBlogDetails'
 import UpdateMyBlog from './UpdateMyBlog'
 import NotFound from './NotFound'
+import 'react-toastify/dist/ReactToastify.css';
 
 function App() {
 
@@ -40,6 +41,7 @@ function App() {
             <Route path='/updatemyblog/:id' element={<UpdateMyBlog/>}/>
             <Route path='*' element={<NotFound/>}/>
           </Routes>
+           <ToastContainer position="top-right" autoClose={3000} />
         </div>
       </div>
     // </Router>
