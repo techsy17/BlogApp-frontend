@@ -14,6 +14,7 @@ import MyBlogDetails from './MyBlogDetails'
 import UpdateMyBlog from './UpdateMyBlog'
 import NotFound from './NotFound'
 import 'react-toastify/dist/ReactToastify.css';
+import { ToastContainer } from 'react-toastify'
 
 function App() {
 
